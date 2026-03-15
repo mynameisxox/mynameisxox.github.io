@@ -14,30 +14,28 @@ Puzzle by [Sofia Santos](https://gralhix.com/list-of-osint-exercises/)
 
 ---
 
-Several details in the prompt stand out: we're given the month and year the photo was taken, the context of the event, and its organizer.
+Plusieurs information semblent importantes dans l'énoncé, on nous donne le mois et l'année où la photo a été prise, le cadre de l'évènement et son organisateur.
+On cherche donc le lieu où a eu lieu un Workshop organisé par **Christiaan Triebert** en **Décembre 2017**.
 
-We therefore search for a workshop hosted by **Christiaan Triebert** in **December 2017**.
-
-Searching these keywords quickly leads us to [this page](https://arij10thannualforum2017.sched.com/event/Cf6S/investigating-war-and-conflict-with-digital-information-hosted-by-bellingcat-br-hosted-by-bellingcat-tqswy-wqy-hrwb-wmntq-nz-blmlwmt-lrqmy), which appears to list events, including one that looks very relevant:
+En cherchant ces mots clés on tombe rapidement sur [ce site](https://arij10thannualforum2017.sched.com/event/Cf6S/investigating-war-and-conflict-with-digital-information-hosted-by-bellingcat-br-hosted-by-bellingcat-tqswy-wqy-hrwb-wmntq-nz-blmlwmt-lrqmy) qui semble répertorier des événements, et notamment un qui semble nous intéresser: 
 
 ![[20260310153915.png]]
 
-Clicking on the event reveals the venue:
+En cliquant sur cet évènement, on retrouve le lieu où il se tenait:
 
-![[20260310154025.png]]
+![[Pasted image 20260310154025.png|300]]
+Le lieu nous est même donné sur Google Maps, mais les coordonnées fournies pointent vers l'Australie, qui semble incohérent. 
 
-A Google Maps link is even provided, but the coordinates point to Australia, which seems inconsistent.
+![[Pasted image 20260313135940.png|400]]
 
-![[20260313135940.png]]
+En voulant en apprendre plus sur le 10ème forum annuel de l'ARIJ, je retombe sur le même site mais cette fois sur un page avec une **Venue Map** :
 
-Digging further into the ARIJ 10th Annual Forum, I land back on the same site, this time on a page with a **Venue Map**:
+![[Pasted image 20260310155155.png|300]]
 
-![[20260310155155.png]]
+Certaines conférence aurait eu lieu à l'adresse suivante: `Dead Sea Road, Swemeh 11180, Jordan`, donc le forum semble avoir eu lieu en Jordanie.
 
-Some sessions list the following address: `Dead Sea Road, Swemeh 11180, Jordan` — so the forum appears to have taken place in Jordan.
-
-Searching for "Al Diwan 1 @ Floor G Jordan", I find [this page](https://movenpick.accor.com/en/middle-east/jordan/dead-sea/resort-dead-sea/meeting-rooms/al-diwan.html) on the Mövenpick hotel website. Al Diwan turns out to be the name of one of the hotel's meeting rooms, but that answer isn't accepted. Continuing to browse, I come across [another meeting room](https://movenpick.accor.com/en/middle-east/jordan/dead-sea/resort-dead-sea/meeting-rooms/the-grand-ball-room.html) and everything matches: the wall color, the carpet pattern:
+En cherchant "Al Diwan 1 @ Floor G jordanie", je trombe sur [cette page](https://movenpick.accor.com/en/middle-east/jordan/dead-sea/resort-dead-sea/meeting-rooms/al-diwan.html) du site de l'hôtel Movepick, Al Diwan serait donc le nom d'une des meetings rooms de l'hotel, mais cette réponse n'est pas accepté. En continuant de regarder, le tombe sur [cette autre meeting room](https://movenpick.accor.com/en/middle-east/jordan/dead-sea/resort-dead-sea/meeting-rooms/the-grand-ball-room.html), et là tout semble matcher, de la couleur des murs au pattern de la moquette :
 
 ![[20260310163332.png]]
 
-#### FLAG: `The Grand Ball Room`
+#### FLAGS: `The Grand Ball Room`

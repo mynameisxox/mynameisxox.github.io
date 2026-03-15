@@ -1,5 +1,5 @@
 
-![[20260310152249.png]]
+![[20260310152249.png|700]]
 
 ```
 Image credit: Street View © Google 2025
@@ -13,20 +13,21 @@ Puzzle by [Merel and Galen, Bellingcat](https://www.bellingcat.com/)
 
 ---
 
-A reverse image search quickly reveals where the photo was taken, leading us to Nepal, and more specifically to [this article](https://republicaorigin.nagariknetwork.com/news/construction-of-overhead-bridge-in-new-baneshwor-completed-two-years-later-than-scheduled-deadline):
+Une recherche d'image inversée nous révèle rapidement l'endroit où la photo a éé prise:
+conduit au Népal, et plus spécifiquement à [cet article](https://republicaorigin.nagariknetwork.com/news/construction-of-overhead-bridge-in-new-baneshwor-completed-two-years-later-than-scheduled-deadline)
 
-![[20260313135406.png]]
+![[20260313135406.png|500]]
 
-This gives us the name of a neighborhood: **New Baneshwor**, located in the city of **Kathmandu**.
+Celui-ci nous donne le nom d'un un quartier: **New Baneshwor**. Ce quartier est située dans la ville de **Katmandou**.
 
-We then search for Al Jazeera articles featuring an image of this street in their header, covering events that took place in New Baneshwor / Kathmandu / Nepal.
+On cherche donc des articles du média Al Jazeera contenant dans son en tête une image de cette rue, et parlant d'événement ayant lieu à New Baneshwor/Katmandou/Népal.
 
-Searching Google for "New Baneshwor / Kathmandu / Nepal Al Jazeera", one of the first results is [this article](https://www.aljazeera.com/features/2025/9/9/we-want-mass-resignations-nepals-gen-z-anger-explodes-after-19-killed):
+En cherchant sur Google "New Baneshwor/Katmandou/Népal Al Jazeera", un des premiers articles est le [suivant](https://www.aljazeera.com/features/2025/9/9/we-want-mass-resignations-nepals-gen-z-anger-explodes-after-19-killed):
 
-![[20260313135624.png]]
+![[20260313135624.png|400]]
 
-The caption under the header image reads: *"Protesters on a Kathmandu street waving the national flag and chanting slogans on Monday Samik Kharel/Al Jazeera"*.
+Le sous-titre de l'image en en-tête indique: "*Protesters on a Kathmandu street waving the national flag and chanting slogans on Monday Samik Kharel/Al Jazeera*".
 
-We've most likely found the right article. The last two words of the title *'Topple this government': Nepal's Gen Z protesters demand mass resignations* give us our answer.
+Nous venons donc probablement de trouver l'article, il ne nous reste plus qu'à rentrer les derniers mots du titre suivant: "*'Topple this government’: Nepal’s Gen Z protesters demand mass resignations*"
 
 ##### FLAG: `mass resignations`
