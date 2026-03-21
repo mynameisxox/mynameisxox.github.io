@@ -3,23 +3,26 @@
 A Chinese student who had been living in France for a year to study French recently returned to her home country for a short one-week vacation. A few days later, her body was found lifeless in a park in China. Local authorities are struggling to understand what happened to her. Before her disappearance, the young woman was very active on social media. Your mission is to retrace her steps and discover which park her body was found in. The victim’s name was Lin Xiayu, and she used the username LinXiayu35170 on social media. Flag format: MCTF{Xxxx_Xxxx}
 ```
 
-Plusieurs informations importantes sont ici exploitables, la plus importante étant son nom d'utilisateur sur les réseaux sociaux. Avec des outils tels que **sherlock** ou **user-scanner**, on trouve vite un compte X:
+---
+
+Several important pieces of information can be exploited here, the most important being her username on social media. With tools such as **sherlock** or **user-scanner**, you quickly find an X account:
 
 ![[20260315191357.png|400]]
 
-Ce compte possède plusieurs posts, dont un qui possède une réponse de la part d'un compte suspect: 
+This account has several posts, including one with a reply from a suspicious account:
 
 ![[20260315191530.png|400]]
 
-Un compte GitHub existe avec le même nom d'utilisateur que ce compte, à savoir **@heaprunner**. 
+A GitHub account exists with the same username as this account, namely **@heaprunner**.
+
 ![[20260315192214.png|300]]
 
-Sur ce compte GitHub, on peut trouver un repository, dans les commit de ce repository, on peut trouver deux commits importants: le premier a servi a supprimé des coordonnées (latitudes, longitudes), le deuxième remplace `athlete = "lulu kicourt"` par `self.runner = "lulu kicourt"`. Les coordonnées pointent vers le district de Congtai, situé en chine, ce qui nous donne un premier indice. Mais c'est le deuxième commit qui permet de passer à l'étape suivante.
+On this GitHub account, you can find a repository. In the commit history of that repository, two important commits can be found: the first was used to delete coordinates (latitude, longitude), the second replaces `athlete = "lulu kicourt"` with `self.runner = "lulu kicourt"`. The coordinates point to the Congtai district, located in China, which gives us a first clue. But it is the second commit that allows us to move on to the next step.
 
-"Runner", ce mot nous fait tout de suite penser à **Strava**, une application souvent utilisé en OSINT car les profils des coureurs sont très souvent publics. Et en effet, en tapant "lulu kicourt", on tombe sur un profil, dont la dernière activité est située en chine !
+"Runner" — this word immediately makes us think of **Strava**, an app commonly used in OSINT since runners' profiles are very often public. And indeed, by searching "lulu kicourt", we come across a profile whose latest activity is located in China!
 
 ![[20260315192705.png|200]]
 
-Il ne reste plus qu'à trouver les parcs situés autour de l'itinéraire du compte, et voilà le flag entre nos mains.
+All that remains is to find the parks located along the account's route, and the flag is ours.
 
 #### FLAG: `MCTF{Zhaoyuan_Park}`
