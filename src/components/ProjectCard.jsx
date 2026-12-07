@@ -1,10 +1,10 @@
 import CopyButton from './CopyButton'
-import { ArrowUpRight, EyeMark, GitIntMark } from './icons'
+import { ArrowUpRight, EyeMark, GitIntMark, GlobeIcon } from './icons'
 
 const marks = { gitint: GitIntMark, eye: EyeMark }
 
 export default function ProjectCard({ project }) {
-  const { name, mark, tags, description, install, repo, screenshot } = project
+  const { name, mark, tags, description, site, install, repo, screenshot } = project
   const Mark = marks[mark]
   const origin = screenshot.origin ?? 'center'
 
@@ -40,8 +40,21 @@ export default function ProjectCard({ project }) {
         <p className="mt-2 text-body text-pretty text-fg-muted">{description}</p>
 
         <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center">
+          {site && (
+            <a
+              href={site}
+              className="press group flex h-9 min-w-0 items-center sm:flex-1 gap-2 rounded-lg bg-canvas pr-2.5 pl-3 shadow-[0_0_0_1px_var(--color-line)] hover:bg-hover"
+            >
+              <GlobeIcon className="size-3.5 shrink-0 text-fg-subtle" />
+              <span className="text-ui font-medium whitespace-nowrap text-fg">Open {name}</span>
+              <span className="min-w-0 flex-1 truncate font-mono text-caption text-fg-subtle">
+                {new URL(site).host}
+              </span>
+              <ArrowUpRight className="size-3.5 shrink-0 text-fg-subtle group-hover:text-fg" />
+            </a>
+          )}
           {install && (
-            <div className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-lg bg-canvas pr-1 pl-3 shadow-[0_0_0_1px_var(--color-line)]">
+            <div className="flex h-9 min-w-0 items-center sm:flex-1 gap-2 rounded-lg bg-canvas pr-1 pl-3 shadow-[0_0_0_1px_var(--color-line)]">
               <code className="min-w-0 flex-1 truncate font-mono text-caption text-fg-muted" title={install}>
                 <span className="text-fg-subtle select-none" aria-hidden="true">
                   ${' '}

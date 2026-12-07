@@ -1,7 +1,8 @@
 /*
- * The projects on the home page and the Projects page. Screenshots live in
- * public/projects: `light` is optional, `zoom` and `origin` frame the part of
- * the screenshot that stays legible at card size.
+ * The projects on the home page and the Projects page. `site` (a live
+ * address) and `install` are optional. Screenshots live in public/projects:
+ * `light` is optional, `zoom` and `origin` frame the part that stays legible
+ * at card size.
  */
 export const projects = [
   {
@@ -27,14 +28,15 @@ export const projects = [
     mark: 'eye',
     tags: ['React', 'Python', 'PostgreSQL'],
     description:
-      'A live OSINT dashboard for geopolitical events, from open data only. A tension index per country computed from GDELT news, military aircraft and naval vessels on a 3D globe, 50+ news feeds, live TV and public webcams.',
+      'A live OSINT dashboard for geopolitical events, from open data only. A tension index per country computed from GDELT news, military aircraft and naval vessels on a 3D globe, 38 news feeds, live TV and public cameras.',
+    site: 'https://third-eye.online',
     repo: 'https://github.com/mynameisxox/ThirdEye',
     screenshot: {
-      dark: '/projects/thirdeye-dark.jpg',
-      width: 1600,
-      height: 996,
+      dark: '/projects/thirdeye-dark.png',
+      width: 1280,
+      height: 800,
       origin: 'center',
-      alt: "ThirdEye's globe, countries colored by tension index with military aircraft over Europe, beside the live News Tracker",
+      alt: "ThirdEye's globe, countries colored by their tension index over the last week, beside the live news feed",
     },
   },
 ]
