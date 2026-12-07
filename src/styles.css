@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+/*
+ * The same tokens as GitInt: one untinted gray ramp, from the page's black to
+ * the light gray of the text. Lines and tints are the ink (white here, black in
+ * the light theme) at low opacity. No accent hue: the one filled button is the
+ * text color.
+ */
+@theme {
+  --color-*: initial;
+  --color-canvas: oklch(0.145 0 0);
+  --color-surface: oklch(0.178 0 0);
+  --color-raised: oklch(0.215 0 0);
+  --color-ink: oklch(1 0 0);
+  --color-hover: color-mix(in oklab, var(--color-ink) 6%, transparent);
+  --color-line: color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --color-line-strong: color-mix(in oklab, var(--color-ink) 14%, transparent);
+  --color-fg: oklch(0.94 0 0);
+  --color-fg-prose: oklch(0.86 0 0);
+  --color-fg-muted: oklch(0.76 0 0);
+  --color-fg-subtle: oklch(0.66 0 0);
+  --color-solid: oklch(0.93 0 0);
+  --color-solid-hover: oklch(1 0 0);
+  --color-on-solid: oklch(0.18 0 0);
+  --color-transparent: transparent;
+
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.4;
+  --text-ui: 0.8125rem;
+  --text-ui--line-height: 1.4;
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.5;
+  --text-lede: 0.9375rem;
+  --text-lede--line-height: 1.6;
+  --text-title: 1.75rem;
+  --text-title--line-height: 1.15;
+
+  --ease-out-soft: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root {
+  --image-outline: oklch(1 0 0 / 0.1);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-canvas: oklch(0.975 0 0);
+    --color-surface: oklch(0.99 0 0);
+    --color-raised: oklch(0.945 0 0);
+    --color-ink: oklch(0 0 0);
+    --color-fg: oklch(0.21 0 0);
+    --color-fg-prose: oklch(0.3 0 0);
+    --color-fg-muted: oklch(0.42 0 0);
+    --color-fg-subtle: oklch(0.5 0 0);
+    --color-solid: oklch(0.21 0 0);
+    --color-solid-hover: oklch(0.3 0 0);
+    --color-on-solid: oklch(0.985 0 0);
+    --image-outline: oklch(0 0 0 / 0.1);
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark light;
+    background: var(--color-canvas);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+    scrollbar-gutter: stable;
+  }
+  body {
+    font-size: var(--text-body);
+    line-height: 1.5;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--color-ink) 22%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-fg);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  /* Tactile feedback on click, always 0.96. */
+  .press {
+    transition-property: scale, background-color, color;
+    transition-duration: 150ms;
+    transition-timing-function: var(--ease-out-soft);
+  }
+  .press:active:not(:disabled) {
+    scale: 0.96;
+  }
+  .image-outline {
+    outline: 1px solid var(--image-outline);
+    outline-offset: -1px;
+  }
+}
+
+/* ---- Copy button: both icons stay in the DOM and cross-fade ---- */
+
+.copy-icon {
+  grid-area: 1 / 1;
+  transition-property: opacity, scale, filter;
+  transition-duration: 200ms;
+  transition-timing-function: var(--ease-out-soft);
+}
+.copy-icon[data-shown="false"] {
+  opacity: 0;
+  scale: 0.25;
+  filter: blur(4px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .copy-icon {
+    transition-property: opacity;
+  }
+  .copy-icon[data-shown="false"] {
+    scale: 1;
+    filter: none;
+  }
+}
+
+/* ---- A writeup's text ---- */
+
+.article {
+  color: var(--color-fg-prose);
+  font-size: 1rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.article > * + * {
+  margin-top: 1.1em;
+}
+.article :where(h2, h3, h4, h5, h6) {
+  color: var(--color-fg);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin-top: 1.8em;
+  text-wrap: balance;
+}
+.article h2 {
+  font-size: 1.25rem;
+}
+.article h3 {
+  font-size: 1.125rem;
+}
+.article :where(h4, h5, h6) {
+  font-size: 1rem;
+}
+.article strong {
+  color: var(--color-fg);
+  font-weight: 600;
+}
+.article a {
+  color: var(--color-fg);
+  text-decoration: underline;
+  text-decoration-color: var(--color-line-strong);
+  text-decoration-thickness: from-font;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 150ms var(--ease-out-soft);
+}
+@media (hover: hover) {
+  .article a:hover {
+    text-decoration-color: currentColor;
+  }
+}
+.article :where(ul, ol) {
+  padding-inline-start: 1.25em;
+}
+.article ul {
+  list-style: disc;
+}
+.article ol {
+  list-style: decimal;
+}
+.article li + li {
+  margin-top: 0.35em;
+}
+.article li::marker {
+  color: var(--color-fg-subtle);
+}
+.article blockquote {
+  border-inline-start: 2px solid var(--color-line-strong);
+  padding-inline-start: 1em;
+  color: var(--color-fg-muted);
+}
+.article hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin-block: 2em;
+}
+.article :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  color: var(--color-fg);
+  background: var(--color-raised);
+  border-radius: 5px;
+  padding: 0.1em 0.35em;
+}
+.article pre {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--color-fg);
+  background: var(--color-surface);
+  box-shadow: 0 0 0 1px var(--color-line);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+.article img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  outline: 1px solid var(--image-outline);
+  outline-offset: -1px;
+}
+.article audio {
+  width: 100%;
+}
+
+/* The challenge's box: the same text, a step smaller. */
+.article-compact {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-fg-muted);
+}
+.article-compact > * + * {
+  margin-top: 0.8em;
+}
+.article-compact img {
+  border-radius: 8px;
+}

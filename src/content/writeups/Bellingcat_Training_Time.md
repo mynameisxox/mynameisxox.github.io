@@ -1,3 +1,13 @@
+---
+title: Training Time
+event: Bellingcat
+date: 2026-03-13
+topics:
+  - Event research
+  - Geolocation
+lang: fr
+---
+
 ![[20260310153431.png]]
 
 ```
@@ -23,14 +33,14 @@ En cherchant ces mots clés on tombe rapidement sur [ce site](https://arij10than
 
 En cliquant sur cet évènement, on retrouve le lieu où il se tenait:
 
-![[Pasted image 20260310154025.png|300]]
+![[20260310154025.png|300]]
 Le lieu nous est même donné sur Google Maps, mais les coordonnées fournies pointent vers l'Australie, qui semble incohérent. 
 
-![[Pasted image 20260313135940.png|400]]
+![[20260313135940.png|400]]
 
 En voulant en apprendre plus sur le 10ème forum annuel de l'ARIJ, je retombe sur le même site mais cette fois sur un page avec une **Venue Map** :
 
-![[Pasted image 20260310155155.png|300]]
+![[20260310155155.png|300]]
 
 Certaines conférence aurait eu lieu à l'adresse suivante: `Dead Sea Road, Swemeh 11180, Jordan`, donc le forum semble avoir eu lieu en Jordanie.
 

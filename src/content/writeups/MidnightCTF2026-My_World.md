@@ -1,6 +1,18 @@
+---
+title: My World
+event: Midnight CTF 2026
+date: 2026-03-16
+topics:
+  - Image metadata
+  - Username pivot
+lang: en
+---
+
 ![[20260315193022.png|400]]
 
+```
 This image contains crucial information for an online note left by the killer.
+```
 
 ---
 

@@ -1,3 +1,13 @@
+---
+title: Lost in Translation
+event: Bellingcat
+date: 2026-03-13
+topics:
+  - Audio
+  - Translation
+lang: en
+---
+
 ![[d0a255a6-22c4-4bb4-8487-49876934d4b2.wav]]
 
 ```
