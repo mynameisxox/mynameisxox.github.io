@@ -1,6 +1,6 @@
 # mynameisxox.github.io
 
-My site: OSINT writeups and the tools I build. React, Vite and Tailwind, in GitInt's design tokens.
+My site: OSINT writeups and my projects. React, Vite and Tailwind, in GitInt's design tokens.
 
 ```sh
 npm install
@@ -29,6 +29,6 @@ Pushing to `main` builds and deploys the site with GitHub Actions (Settings → 
 
 Everything before the first `---` line is the challenge: quoted in a plain code block, it gets its own box. A `#### FLAG: \`…\`` heading becomes the hidden flag at the end of the page.
 
-## Adding a tool
+## Adding a project
 
-Add it to `src/content/tools.js`, with its screenshots in `public/tools/`.
+Add it to `src/content/projects.js`, with its screenshots in `public/projects/`.

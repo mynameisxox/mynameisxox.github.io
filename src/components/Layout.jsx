@@ -37,8 +37,8 @@ export default function Layout() {
           <NavLink to="/writeups" className={navLink}>
             Writeups
           </NavLink>
-          <NavLink to="/tools" className={navLink}>
-            Tools
+          <NavLink to="/projects" className={navLink}>
+            Projects
           </NavLink>
           <a
             href={GITHUB}

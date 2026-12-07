@@ -1,9 +1,9 @@
 import { lazy, Suspense } from 'react'
-import { HashRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
-import Tools from './pages/Tools'
+import Projects from './pages/Projects'
 import Writeups from './pages/Writeups'
 
 // The Markdown renderer is most of the code; only a writeup's page loads it.
@@ -25,7 +25,8 @@ export default function App() {
               </Suspense>
             }
           />
-          <Route path="tools" element={<Tools />} />
+          <Route path="projects" element={<Projects />} />
+          <Route path="tools" element={<Navigate to="/projects" replace />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

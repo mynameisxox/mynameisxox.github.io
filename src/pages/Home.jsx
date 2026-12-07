@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
 import SectionHeading from '../components/SectionHeading'
-import ToolCard from '../components/ToolCard'
+import ProjectCard from '../components/ProjectCard'
 import WriteupList from '../components/WriteupList'
 import { ArrowRight } from '../components/icons'
 import { useTitle } from '../lib/site'
-import { tools } from '../content/tools'
+import { projects } from '../content/projects'
 import { writeups } from '../lib/writeups'
 
 const LATEST = 6
@@ -17,15 +17,15 @@ export default function Home() {
       <h1 className="text-title font-semibold tracking-[-0.02em] text-balance">Aurélien J.</h1>
       <p className="mt-3 max-w-[62ch] text-lede text-pretty text-fg-muted">
         Computer science student in Paris, 21. I like <strong className="font-medium text-fg">OSINT</strong>: CTF
-        challenges, geolocation puzzles, and the tools that solve them faster. Here are the tools I build and writeups
-        of the challenges I’ve solved.
+        challenges, geolocation puzzles, and the tools that solve them faster. Here are my projects and writeups of the
+        challenges I’ve solved.
       </p>
 
-      <section aria-labelledby="tools" className="mt-16">
-        <SectionHeading id="tools">Tools</SectionHeading>
+      <section aria-labelledby="projects" className="mt-16">
+        <SectionHeading id="projects">Projects</SectionHeading>
         <div className="space-y-3">
-          {tools.map((tool) => (
-            <ToolCard key={tool.name} tool={tool} />
+          {projects.map((project) => (
+            <ProjectCard key={project.name} project={project} />
           ))}
         </div>
       </section>
