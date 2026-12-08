@@ -14,7 +14,7 @@ export default function Flag({ value }) {
           <ChevronDown className="size-3.5 transition-[rotate] duration-150 ease-[var(--ease-out-soft)] group-open:rotate-180" />
         </span>
       </summary>
-      <div className="mx-1.5 mb-1.5 flex min-h-10 items-center gap-2 rounded-lg bg-canvas py-1 pr-1.5 pl-3 shadow-[0_0_0_1px_var(--color-line)]">
+      <div className="-mt-1 flex items-center gap-2 pr-2.5 pb-2.5 pl-4">
         <code className="min-w-0 flex-1 font-mono text-ui break-all text-fg">{value}</code>
         <CopyButton value={value} label="Copy the flag" />
       </div>
