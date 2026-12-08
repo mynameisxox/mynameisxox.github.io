@@ -94,20 +94,17 @@ export function GitIntMark({ className = 'size-4.5' }) {
   )
 }
 
-/* ThirdEye's mark: an eye, its pupil filled. */
-export function EyeMark({ className = 'size-4.5' }) {
+/*
+ * ThirdEye's mark, the eye in its header (ORAwhite.svg), used as a mask so it
+ * takes the text color in both themes.
+ */
+export function EyeMark({ className = 'h-3 w-6' }) {
   return (
-    <svg aria-hidden="true" viewBox="0 0 24 24" className={className}>
-      <path
-        d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinejoin="round"
-        opacity="0.55"
-      />
-      <circle cx="12" cy="12" r="3.25" fill="currentColor" />
-    </svg>
+    <span
+      aria-hidden="true"
+      className={`inline-block bg-current ${className}`}
+      style={{ mask: 'url(/projects/thirdeye-mark.png) center / contain no-repeat' }}
+    />
   )
 }
 
