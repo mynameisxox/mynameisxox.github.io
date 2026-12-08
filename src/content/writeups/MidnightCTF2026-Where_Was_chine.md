@@ -28,7 +28,7 @@ A GitHub account exists with the same username as this account, namely **@heapru
 
 On this GitHub account, you can find a repository. In the commit history of that repository, two important commits can be found: the first was used to delete coordinates (latitude, longitude), the second replaces `athlete = "lulu kicourt"` with `self.runner = "lulu kicourt"`. The coordinates point to the Congtai district, located in China, which gives us a first clue. But it is the second commit that allows us to move on to the next step.
 
-"Runner" — this word immediately makes us think of **Strava**, an app commonly used in OSINT since runners' profiles are very often public. And indeed, by searching "lulu kicourt", we come across a profile whose latest activity is located in China!
+"Runner": this word immediately makes us think of **Strava**, an app commonly used in OSINT since runners' profiles are very often public. And indeed, by searching "lulu kicourt", we come across a profile whose latest activity is located in China!
 
 ![[20260315192705.png|200]]
 

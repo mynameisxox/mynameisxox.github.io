@@ -16,7 +16,7 @@ This image contains crucial information for an online note left by the killer.
 
 ---
 
-We are given an image and told that information is hidden inside it. First reflex: use Exiftool/Jimpl to check the metadata — and we quickly find a comment hidden in the image:
+We are given an image and told that information is hidden inside it. First reflex: use Exiftool/Jimpl to check the metadata, and we quickly find a comment hidden in the image:
 ```
 > exiftool Downloads/planet.png
 ExifTool Version Number         : 13.50
@@ -38,7 +38,7 @@ Let's continue our investigation with this new pivot: `0xForSure`. This string l
 
 ![[20260315194242.png|300]]
 
-YouTube and Pinterest appear to be false positives, but interestingly, a Roblox account seems to exist — and indeed it does:
+YouTube and Pinterest appear to be false positives, but interestingly, a Roblox account seems to exist, and indeed it does:
 
 ![[20260315194350.png|300]]
 
