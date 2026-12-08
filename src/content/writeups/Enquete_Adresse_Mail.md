@@ -1,5 +1,5 @@
 ---
-title: D'une adresse mail anonyme à une identité
+title: D'un pseudo à une famille
 event: Enquête perso
 date: 2026-07-10
 topics:
