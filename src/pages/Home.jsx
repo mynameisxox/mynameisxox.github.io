@@ -17,8 +17,8 @@ export default function Home() {
       <h1 className="text-title font-semibold tracking-[-0.02em] text-balance">Aurélien J.</h1>
       <p className="mt-3 max-w-[62ch] text-lede text-pretty text-fg-muted">
         Computer science student in Paris, 21. I like <strong className="font-medium text-fg">OSINT</strong>: CTF
-        challenges, geolocation puzzles, and the tools that solve them faster. Here are my projects and writeups of the
-        challenges I’ve solved.
+        challenges, online investigations, and the tools that make them faster. Here are my projects and writeups of
+        some interesting challenges I’ve solved.
       </p>
 
       <section aria-labelledby="projects" className="mt-16">
