@@ -1,7 +1,7 @@
 ---
 title: My World
 event: Midnight CTF 2026
-date: 2026-03-16
+date: 2026-03-15
 topics:
   - Image metadata
   - Username pivot
